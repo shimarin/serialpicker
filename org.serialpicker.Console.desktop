@@ -1,0 +1,14 @@
+# The file name must match the GApplication ID set in serialpicker.py
+# (org.serialpicker.Console): GNOME associates a running window with this
+# file via that ID, which is how the running window gets its icon.
+[Desktop Entry]
+Type=Application
+Name=serialpicker
+GenericName=USB Serial Console Picker
+Comment=Open serial consoles on USB serial adapters
+Exec=serialpicker
+Icon=utilities-terminal
+Terminal=false
+Categories=Utility;GTK;
+Keywords=serial;tty;console;picocom;KVM;RS232;
+StartupNotify=true
