@@ -53,6 +53,7 @@ CONFIG_DIR = os.path.join(GLib.get_user_config_dir(), "serialpicker")
 CONFIG_FILE = os.path.join(CONFIG_DIR, "config.json")
 
 # The terminal emulator and the serial client that do the actual I/O.
+# NB: the freedesktop "Terminal Intent" spec (draft, unimplemented) would standardize terminal selection: https://specifications.freedesktop.org/terminal-intent/latest/
 TERMINAL = "kgx"        # gnome-console
 CLIENT = "picocom"
 
